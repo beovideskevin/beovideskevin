@@ -2,10 +2,6 @@
 
 Full Stack & Backend Software Engineer with 14+ years of experience architecting scalable distributed systems, high-throughput microservices, and secure SaaS products across Fintech, Telecom, and Healthcare. Proven track record leading development using TypeScript, Node.js, PHP (Laravel/Phalcon), Python, React, Vue.js and AWS cloud-native infrastructure. Solid understanding of programming principles, project life cycles, and best practices. Experienced in managing small to medium projects and collaborating effectively with cross-functional teams.
 
-## Publications
-
-[Perspectivas del Arte Digital.](https://www.amazon.com/Perspectiva-del-arte-digital-Spanish/dp/B08LNL5BW8) (Casa Editorial Ex Libris. Mexico, 2020).
-
 <!--
 **beovideskevin/beovideskevin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
